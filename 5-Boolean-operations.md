@@ -42,5 +42,86 @@ Therefore, the expression inside the if-statement (line 9) is not executed.
 
 ## Operators
 There are currently a total of four operators which can be used with my interpreter.
+
 ### The operator "="
-The operator `=` compares the two next values. If they are _identical_, the boolean _T_ will be returned. If they are not identical, the boolean _NIL_ will be returned.
+The operator `=` compares the two next values. If they are **identical**, the boolean _T_ will be returned. If they are not identical, the boolean _NIL_ will be returned.
+
+The operator _=_ can compare multiply types of values:
+- numbers
+- strings
+- booleans
+
+An example might be:
+```lisp
+1 | (if (= 3 3) (                        ;Checks wheter 3 is equal to 3 (This is the case, therefore "T" is returned).
+2 |     (princ "The condition is true.") ;statement is executed if the condition returns "T".
+3 | ))
+```
+Output:
+```
+The condition is true.
+```
+What happened?:
+
+The condition in the if-statement checks the condition `(= 3 3)`. This translates to _3 = 3_, which is true. Therefore the boolean _T_ is returned.
+
+### The operator "!"
+The operator `!` compares the next two values. If these are **not identical**, the value _T_ will be returned. If they are identical, the value _NIL_ will be returned.
+
+The operator _!_ can compare multiple types of values:
+- numbers
+- strings
+- booleans
+
+An example might be:
+```lisp
+1 | (if (! 5 3) (                        ;Checks wheter 5 is not equal to 3 (This is the case, therefore "T" is returned).
+2 |     (princ "The condition is true.") ;statement is executed if the condition returns "T".
+3 | ))
+```
+Output:
+```
+The condition is true.
+```
+
+What happened?:
+
+The if-statement in line 1 checks the condition `(! 5 3)`, which translates to _5 != 3_. This condition is true (since 5 is not equal to 3), therefore the boolean _T_ is returned.
+
+### The operator "<"
+The operator `<` compares the next two values. If the first of the two values is **less than** the second value, the boolean _T_ is returned. If the first value is equal to or larger than the second value, the boolean _NIL_ is returned.
+
+The operator _<_ can only compare numerical values, such as numbers.
+
+An example might be:
+```lisp
+1 | (if (< 3 7) (                        ;Checks wheter 3 is less than 7 (This is the case, therefore "T" is returned).
+2 |     (princ "The condition is true.") ;statement is executed if the condition returns "T".
+3 | ))
+```
+Output:
+```
+The condition is true.
+```
+
+What happened?:
+The if-statement in line 1 checks the condition `(< 3 7)`, which translates to _3 < 7_. This condition is true, therefore the boolean _T_ is returned.
+
+### The operator ">"
+The operator `>` compares the next two values. If the first of the two values is **more than** the second value, the boolean _T_ is returned. If the first value is equal to or less than the second value, the boolean _NIL_ is returned.
+
+The operator _>_ can only compare numerical values, such as numbers.
+
+An example might be:
+```lisp
+1 | (if (> 5 3) (                        ;Checks wheter 5 is more than 3 (This is the case, therefore "T" is returned).
+2 |     (princ "The condition is true.") ;statement is executed if the condition returns "T".
+3 | ))
+```
+Output:
+```
+The condition is true.
+```
+
+What happened?:
+The if-statement in line 1 checks the condition `(> 5 3)`, which translates to _5 > 3_. This condition is true, therefore the boolean _T_ is returned.
