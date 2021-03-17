@@ -1,5 +1,9 @@
 # Arithmetic operations
-An arithmetic operation in lisp consists of a list, in which are multiple elements. The first element in such a list is always an _operator_. After that, there are as many operands as you want. Arithmetic operations only work with numeric operands. Bear that in mind. An example might be: `(+ 13 5)`, which translates to _13 + 5_. You can add another operand, such as `(+ 13 5 -7)` (translates to _13 + 5 + (-5)_), and so on.
+An arithmetic operation in lisp consists of a list, in which are multiple elements. The first element in such a list is always an _operator_. After that, there are as many operands as you want. Arithmetic operations only work with numeric operands. Bear that in mind. An example might be: `(+ 13 5)`, which translates to _13 + 5_.
+
+You can add another operand, such as `(+ 13 5 -7)` (translates to _13 + 5 + (-5)_), and so on.
+
+
 If you want to encapsulate operations, just add another list inside the operation: `(+ 13 5 (* 2 10) -7)`, which translates to _13 + 5 + (2 * 10) + (-7)_. As explained, operations like these can be encapsulated.
 
 The value, which is returned by such operations is used in a source code. You can print such an operation and so on. Here are a few examples:
