@@ -91,4 +91,3 @@ The program declares a new variable with the name A in line 1. The value of said
 ```
 ### What happens?
 The program declares a new variable with the name A in line 1. In line two, the user has to input anything. After the user presses the _ENTER-button_, whatever he or she has typed is now stored in variable A. In line 3, the value of A (the user's input) is printed.
-***
