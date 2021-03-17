@@ -7,4 +7,3 @@ A simple lisp code might look like this:
 (setf A 5) ;Set the value of A to 5.
 (princ A)  ;Print the value of A.
 ```
-***
