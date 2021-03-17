@@ -1,1 +1,1 @@
-Welcome to the LispInterpreter wiki!
+This lisp interpreter can interpret simple source code that is written in the programming lisp. Although this "lisp" is a somewhat adapted and simplified version of many other dialects.
