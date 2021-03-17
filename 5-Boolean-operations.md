@@ -38,7 +38,7 @@ Therefore, the expression inside the if-statement (line 5) is executed.
 
 In line 8, there is another if-statement. The condition of this statement checks through the operator `!`, if the two next values, which are the value of A and 15 are _not identical_. Since the value of A is 15, the condition returns the boolean _NIL_.
 Therefore, the expression inside the if-statement (line 9) is not executed.
-**
+***
 
 ## Operators
 There are currently a total of four operators which can be used with my interpreter.
