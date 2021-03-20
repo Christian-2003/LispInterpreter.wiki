@@ -3,7 +3,7 @@ An interpreter is a piece of software which is frequently used to run source cod
 I will not go any further into the details on how an interpreter works, since there are many detailed descriptions about this topic.
 
 # 2. Topics of this wiki
-- General information about the Lisp syntax (todo: insert link)
+- [General information about the Lisp syntax](https://github.com/ChosenChris/LispInterpreter/wiki/General-information-about-the-Lisp-syntax)
 - Arithmetic operations (todo: insert link)
 - Boolean operations (todo: insert link)
 - List of available keywords (todo: insert link)
