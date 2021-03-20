@@ -25,9 +25,8 @@ The element _()_ contains all the parameters of a function. Because this functio
 the element _( (...) )_ contains all the expressions inside this function. These expressions consists of lists as well.
 
 ***
-
-[Previous page]()
+[Previous page](https://github.com/ChosenChris/LispInterpreter/wiki)
 |
-[Home]()
+[Home](https://github.com/ChosenChris/LispInterpreter/wiki)
 |
 [Next page]()
