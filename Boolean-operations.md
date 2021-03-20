@@ -131,4 +131,4 @@ The if-statement in line 1 checks the condition `(> 5 3)`, which translates to _
 |
 [Home](https://github.com/ChosenChris/LispInterpreter/wiki)
 |
-[Next page]()
+[Next page](https://github.com/ChosenChris/LispInterpreter/wiki/Boolean-operations)
