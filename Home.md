@@ -4,7 +4,7 @@ I will not go any further into the details on how an interpreter works, since th
 
 # 2. Topics of this wiki
 - [General information about the Lisp syntax](https://github.com/ChosenChris/LispInterpreter/wiki/General-information-about-the-Lisp-syntax)
-- Arithmetic operations (todo: insert link)
+- [Arithmetic operations](https://github.com/ChosenChris/LispInterpreter/wiki/Arithmetic-operations)
 - Boolean operations (todo: insert link)
 - List of available keywords (todo: insert link)
 - informations about functions (todo: insert link)
