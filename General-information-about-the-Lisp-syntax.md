@@ -29,4 +29,4 @@ the element _( (...) )_ contains all the expressions inside this function. These
 |
 [Home](https://github.com/ChosenChris/LispInterpreter/wiki)
 |
-[Next page]()
+[Next page](https://github.com/ChosenChris/LispInterpreter/wiki/Arithmetic-operations)
