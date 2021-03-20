@@ -1,4 +1,4 @@
-# 1 Arithmetic operations
+# 1. Arithmetic operations
 An arithmetic operation in lisp consists of a list, in which are multiple elements. The first element in such a list is always an _operator_. After that, there are as many operands as you want. Arithmetic operations only work with numeric operands. Bear that in mind. An example might be: `(+ 13 5)`, which translates to _13 + 5_.
 
 You can add another operand, such as `(+ 13 5 -7)` (translates to _13 + 5 + (-5)_), and so on.
@@ -29,7 +29,7 @@ The value, which is returned by such operations is used in a source code. You ca
 5 | ))
 ```
 
-# 2 List of arithmetic operators
+# 2. List of arithmetic operators
 Currently, there are a total of four operators, which can be used in arithmetic operations:
 
 ### The operator "+"
