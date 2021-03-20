@@ -12,5 +12,3 @@ I will not go any further into the details on how an interpreter works, since th
 ***
 
 [Next Page](https://github.com/ChosenChris/LispInterpreter/wiki/General-information-about-the-Lisp-syntax)
-|
-[Home](https://github.com/ChosenChris/LispInterpreter/wiki)
