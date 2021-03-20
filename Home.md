@@ -1,1 +1,10 @@
-This lisp interpreter can interpret simple source code that is written in the programming lisp. Although this "lisp" is a somewhat adapted and simplified version of many other dialects.
+# 1. Interpreter
+An interpreter is a piece of software which is frequently used to run source code, which is written in a specified language. This interpreter can run a somewhat adapted (and simplified) version of the programming language Lisp.
+I will not go any further into the details on how an interpreter works, since there are many detailed descriptions about this topic.
+
+# 2. Topics of this wiki
+- General information about the Lisp syntax (todo: insert link)
+- Arithmetic operations (todo: insert link)
+- Boolean operations (todo: insert link)
+- List of available keywords (todo: insert link)
+- informations about functions (todo: insert link)
