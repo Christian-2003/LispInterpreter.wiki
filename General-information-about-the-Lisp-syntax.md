@@ -1,4 +1,4 @@
-# Syntax
+# 1. Syntax
 Source code in Lisp consists of multiple expressions which are written into lists.
 
 Lists contain multiple elements and are sourrounded by normal parenthesis. A simple list might look like this: `(5 8 74)`. This list contains the elements _5_, _8_ and _74_, which in this case are all numbers.
