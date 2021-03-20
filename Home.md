@@ -11,8 +11,6 @@ I will not go any further into the details on how an interpreter works, since th
 
 ***
 
-[Previous page]()
-|
 [Next Page]()
 |
-[Home]()
+[Home](https://github.com/ChosenChris/LispInterpreter/wiki)
