@@ -8,3 +8,11 @@ I will not go any further into the details on how an interpreter works, since th
 - Boolean operations (todo: insert link)
 - List of available keywords (todo: insert link)
 - informations about functions (todo: insert link)
+
+***
+
+[Previous page]()
+|
+[Next Page]()
+|
+[Home]()
