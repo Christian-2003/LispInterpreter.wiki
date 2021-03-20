@@ -53,4 +53,4 @@ An example might be: `(/ 32 2 4)`, which translates to _32 / 2 / 4_.
 |
 [Home](https://github.com/ChosenChris/LispInterpreter/wiki)
 |
-[Next page]()
+[Next page](https://github.com/ChosenChris/LispInterpreter/wiki/Boolean-operations)
