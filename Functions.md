@@ -140,9 +140,19 @@ You can call a function from inside a function. As long as you have an intact re
 ```
 ### Output:
 ```
-fib(0)=
-fib(0)=
-fib(0)=
-fib(0)=
-fib(0)=
+fib(0)=0
+fib(1)=1
+fib(2)=1
+fib(3)=2
+fib(4)=3
+fib(5)=5
+fib(6)=8
+fib(7)=13
+fib(8)=21
+fib(9)=34
 ```
+
+***
+[Previous page](https://github.com/ChosenChris/LispInterpreter/wiki/List-of-available-keywords)
+|
+[Home](https://github.com/ChosenChris/LispInterpreter/wiki)
