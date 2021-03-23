@@ -7,6 +7,7 @@ I will not go any further into the details on how an interpreter works, since th
 - [Arithmetic operations](https://github.com/ChosenChris/LispInterpreter/wiki/Arithmetic-operations)
 - [Boolean operations](https://github.com/ChosenChris/LispInterpreter/wiki/Boolean-operations)
 - [List of available keywords](https://github.com/ChosenChris/LispInterpreter/wiki/List-of-available-keywords)
+- [Functions](https://github.com/ChosenChris/LispInterpreter/wiki/Functions)
 
 ***
 
