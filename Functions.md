@@ -98,6 +98,7 @@ The main function is the first function to be executed by the interpreter. Unlik
 
 # 6. Recursion:
 > As everybody anticipated: Yes, my Interpreter supports recursion.
+
 I will not go into any further details about recursion, since it works like is does in most other programming languages as well.
 
 You can call a function from inside a function. As long as you have an intact recursion anchor, there are no problems with that.
