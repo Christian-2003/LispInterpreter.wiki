@@ -97,3 +97,5 @@ The keyword `return` is used to **return a value of a function** at any point. T
 [Previous page](https://github.com/ChosenChris/LispInterpreter/wiki/Boolean-operations)
 |
 [Home](https://github.com/ChosenChris/LispInterpreter/wiki)
+|
+[Next page](https://github.com/ChosenChris/LispInterpreter/wiki/Functions)
