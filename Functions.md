@@ -25,7 +25,7 @@ The last element in this list represents all statements inside the function. Whe
 3 |     (princln (+ a b))
 4 | ))
 ```
-As you can see: This functtion prints the sum of the two values which are passed as parameters.
+As you can see: This function prints the sum of the two values which are passed as parameters.
 
 In line 1, you can see the keyword **defun** which indicates that a new function is defined. Next to the keyword, there is the function name _print_sum_. Whenever this function should be called, you must use this name. After the function name, there is a list of parameters. In this case, there are just the parameters _a_ and _b_. Whenever this function is called, exactly two values must be passed onto the function. After that, in lines 2 and 3, you can see the two statements which are executed when the function is called.
 
