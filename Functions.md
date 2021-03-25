@@ -39,6 +39,7 @@ The second element in this list represents the value to be returned. There are m
 - The return value of another function
 - The value of a variable
 - The result of a arithmetic operation
+
 If you do not specify the return value, the value _0.00_ is simply returned.
 
 ### An example for return values might be:
