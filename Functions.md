@@ -126,17 +126,9 @@ You can call a function from inside a function. As long as you have an intact re
 20 |         ))
 21 |     ))
 22 |     (if (> n 1) (
-23 |         (var fib1)
-24 |         (var fib1param)
-25 |         (setf fib1param (- n 1))
-26 |         (setf fib1 fib(fib1param)) ;Recursion
-27 |         (var fib2)
-28 |         (var fib2param)
-29 |         (setf fib2param (- n 2))
-30 |         (setf fib2 fib(fib2param)) ;Recursion
-31 |         (return (+ fib1 fib2))
-32 |     ))
-33 | ))
+23 |         (return (+ fib((- n 1)) fib((- n 2))))
+24 |     ))
+25 | ))
 ```
 ### Output:
 ```
