@@ -83,9 +83,7 @@ Return values can be incorporated in multiple occurrences:
 - Changing a variable's value
 - Printing a value
 - Another return value
-
->However, you cannot incorporate a return value in any arithmetic or boolean operation. This still needs to be implemented.
->-ChosenChris
+- Any arithmetic operation
 
 # 5. The main()-function:
 The main function is the first function to be executed by the interpreter. Unlike other functions, which might have parameters, the _main()_-function must not have any parameters. The _main()_-function does not have a return value as well. You can still end the functions iteration through a _return_-statement. However, any returned value is simply ignored.
