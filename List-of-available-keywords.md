@@ -1,13 +1,22 @@
-# 1. Keywords
+# 1. Keywords:
 Currently, there are a variety of keywords in place that are useable with my interpreter.
-## 1.1. The keyword "var"
+
+<br/>
+<br/>
+<br/>
+
+## 1.1. The keyword `var`:
 The keyword `var` is used to **declare a new variable**. After this keyword, there is exactly one other element in the list, which represents the name of the variable. The name can be anything. However, the name should ever start with a letter (and not e.g. a number). The value of any variable is 0.00 until it is changed. Variables in lisp do not have a datatype, so you can store numbers, strings, booleans etc. in them.
 ### An example might be:
 ```lisp
 1 | (var PI) ;Declare a new variable with the name "PI".
 ```
 
-## 1.2. The keyword "setf"
+<br/>
+<br/>
+<br/>
+
+## 1.2. The keyword `setf`:
 The keyword `setf` is used **to change (or set) the value of a variable**. After this keyword, there two other elements in the list, which represents the name of the variable which is supposed to be changed, and the value to which the variable should be changed. Bear in mind that the variable has to be declared (through the use of `var`) before it can be used.
 The variable can be changed to
 - a number (e.g. `3.1415`)
@@ -21,7 +30,11 @@ The variable can be changed to
 2 | (setf PI 3.1415) ;Set the value of PI to 3.1414.
 ```
 
-## 1.3. The keywords "princ" and "princln"
+<br/>
+<br/>
+<br/>
+
+## 1.3. The keywords `princ` and `princln`:
 These keywords are used to **print an element in the console**. There is one more element in the list besides the keyword. This element is printed into the console. The difference between `princ` and `princln` is the following: "princ" just prints the element while "princln" adds a new line afterwards.
 There are multiple elements that can be printed:
 - a number (e.g. `3.1415`)
@@ -37,7 +50,11 @@ There are multiple elements that can be printed:
 4 | (princln PI)                       ;Print the value of PI.
 ```
 
-## 1.4. The keyword "scan"
+<br/>
+<br/>
+<br/>
+
+## 1.4. The keyword `scan`:
 The keyword `scan` is used to **scan the user's input** and store it in a variable. There is one other element in the list, which represents the variable name in which the user's input should be stored. The interpreter starts to scan the user's input when the keyword "scan" is found in the source code and finishes scanning after the user presses the ENTER-button.
 ### An example might be:
 ```lisp
@@ -47,7 +64,11 @@ The keyword `scan` is used to **scan the user's input** and store it in a variab
 4 | (princln INPUT)        ;Print the value of PI.
 ```
 
-## 1.5. The keyword "if"
+<br/>
+<br/>
+<br/>
+
+## 1.5. The keyword `if`:
 The keyword `if` is used for an **if-statement**. There are two more elements in the list. The second element represents a boolean comparison (e.g. `(< PI 5)`; more on that later) and the third element contains a list in which all expressions are located that are supposed to be executed if the condition is _true_.
 ### An example might be:
 ```lisp
@@ -57,9 +78,25 @@ The keyword `if` is used for an **if-statement**. There are two more elements in
 4 |     (princ "The value of the VARIABLE is less than 5.") ;Expression is executed if condition is true.
 5 | ))
 ```
-If-statements can be encapsulated. Bear in mind that variables, which are created inside an if-statement are available even after the statement is executed. There are only global variables in my interpreter.
+If-statements can be encapsulated.
 
-## 1.6. The keyword "while"
+If you want some expressions to be executed, if the condotion is not _true_, you can add another list of expressions to the end of the statement. These expressions will be executed if the condition is _false_.
+### An example might be:
+```lisp
+1 | (var VARIABLE)
+2 | (setf VARIABLE 7)
+3 | (if (< VARIABLE 5) ( ;Condition checks wheter the value of VARIABLE is less than 5.
+4 |     (princ "The value of the VARIABLE is less than 5.") ;Expression is executed if condition is true.
+5 | ) (
+6 |     (princ "The value of the VARIABLE is more than 5.") ;Expression is executed if condition is false.
+7 | ))
+```
+
+<br/>
+<br/>
+<br/>
+
+## 1.6. The keyword `while`:
 The keyword `while` is used for an **while-loop**. There are two more elements in the list. The second element represents the condition that is evaluated before every iteration of the expressions, which are located in the third position. If the condition is _true_, the expressions are executed. After this, the condition is evaluated again. Only if the conditions returns the value _false_ (or _NIL_ in lisp), the expressions are no longer executed.
 ### An example might be:
 ```lisp
@@ -71,7 +108,11 @@ The keyword `while` is used for an **while-loop**. There are two more elements i
 6 | ))
 ```
 
-## 1.7. The keyword "defun"
+<br/>
+<br/>
+<br/>
+
+## 1.7. The keyword `defun`:
 The keyword `defun` is used to **define a new function**. There are exactly three more elements in it's list. The second element represents the name of the function. The third element is a list which contains all parameters of this function. The fourth element is a list with all expressions of the function.
 ### An example might be:
 ```lisp
@@ -82,7 +123,11 @@ The keyword `defun` is used to **define a new function**. There are exactly thre
 5 | ))
 ```
 
-## 1.8. The keyword "return"
+<br/>
+<br/>
+<br/>
+
+## 1.8. The keyword `return`:
 The keyword `return` is used to **return a value of a function** at any point. There is exactly one more element in the list, which represents the value which should be returned.
 ### An example might be:
 ```lisp
