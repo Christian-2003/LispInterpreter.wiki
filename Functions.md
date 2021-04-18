@@ -1,8 +1,14 @@
-# 1. General information
+# 1. General information:
 In Lisp, every bit of source code is written into functions. The first function which is executed by my interpreter is the **main**-function. From there on you can execute any other function, or source code inside said function.
 
-# 2. Syntax
+<br/>
+<br/>
+<br/>
+
+# 2. Syntax:
 As always, everything in Lisp is written into lists. The main function consists of a list which includes four seperate elements:
+
+<br/>
 
 ## 2.1. Elements of a function definition:
 
@@ -18,6 +24,8 @@ The next element is a list of parameters. Everytime the function is called, an e
 ### A list of statements:
 The last element in this list represents all statements inside the function. Whenever the function gets called, all these statements are executed until a _return_-statement is found. For further information see the [list of available keywords](https://github.com/ChosenChris/LispInterpreter/wiki/List-of-available-keywords).
 
+<br/>
+
 ## 2.2. An example
 ```lisp
 1 | (defun print_sum (a b) (
@@ -28,6 +36,10 @@ The last element in this list represents all statements inside the function. Whe
 As you can see: This function prints the sum of the two values which are passed as parameters.
 
 In line 1, you can see the keyword **defun** which indicates that a new function is defined. Next to the keyword, there is the function name _print_sum_. Whenever this function should be called, you must use this name. After the function name, there is a list of parameters. In this case, there are just the parameters _a_ and _b_. Whenever this function is called, exactly two values must be passed onto the function. After that, in lines 2 and 3, you can see the two statements which are executed when the function is called.
+
+<br/>
+<br/>
+<br/>
 
 # 3. Return values:
 Whenever the interpreter encounters the _return_-statement, the function returns the value right next to the keyword. For further information on the _return_-statement, you can view the [list of available keywords](https://github.com/ChosenChris/LispInterpreter/wiki/List-of-available-keywords#18-the-keyword-return).
@@ -48,6 +60,10 @@ If you do not specify the return value, the value _0.00_ is simply returned.
 2 |     (return (+ a b)) ;Return the result of a + b.
 3 | ))
 ```
+
+<br/>
+<br/>
+<br/>
 
 # 4. Function call:
 Functions can be called from any other function. For that, you just have to name the function. Right after the function name, you add a parenthesis in which you give all the values which should be passed as parameters. Lets take the example function "print_sum" from above and call the function from inside the "main"-function:
@@ -85,6 +101,10 @@ Return values can be incorporated in multiple occurrences:
 - Another return value
 - Any arithmetic operation
 
+<br/>
+<br/>
+<br/>
+
 # 5. The main()-function:
 The main function is the first function to be executed by the interpreter. Unlike other functions, which might have parameters, the _main()_-function must not have any parameters. The _main()_-function does not have a return value as well. You can still end the functions iteration through a _return_-statement. However, any returned value is simply ignored.
 
@@ -94,6 +114,10 @@ The main function is the first function to be executed by the interpreter. Unlik
 2 |     (princ "This is the main()-function.")
 3 | ))
 ```
+
+<br/>
+<br/>
+<br/>
 
 # 6. Recursion:
 > As everybody anticipated: Yes, my Interpreter supports recursion.
@@ -143,6 +167,15 @@ fib(7)=13
 fib(8)=21
 fib(9)=34
 ```
+
+<br/>
+<br/>
+<br/>
+
+# 7. Predefined functions:
+There are a number of predefined functions, which can be used by the developer. For further information on these function, please see their [documentation](https://github.com/ChosenChris/LispInterpreter/wiki/Predefined-functions).
+
+<br/>
 
 ***
 [Previous page](https://github.com/ChosenChris/LispInterpreter/wiki/List-of-available-keywords)
