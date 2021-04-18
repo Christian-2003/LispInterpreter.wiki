@@ -59,7 +59,7 @@ The keyword `scan` is used to **scan the user's input** and store it in a variab
 ### An example might be:
 ```lisp
 1 | (var INPUT)            ;Declare a new variable with the name "PI".
-2 | (scan INPU)            ;Set the value of PI to 3.1414.
+2 | (scan INPUT)            ;Set the value of PI to 3.1414.
 3 | (princ "User input: ") ;Print the String.
 4 | (princln INPUT)        ;Print the value of PI.
 ```
