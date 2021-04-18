@@ -4,14 +4,12 @@ Predefined functions are functions, which are incoded into to source code of the
 <br/>
 
 ## 1.1. List of predefined functions:
-[sin]()
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
-[]()
+[sin](https://github.com/ChosenChris/LispInterpreter/wiki/Predefined-functions#21-sin)<br/>
+[cos](https://github.com/ChosenChris/LispInterpreter/wiki/Predefined-functions#22-cos)<br/>
+[tan](https://github.com/ChosenChris/LispInterpreter/wiki/Predefined-functions#23-tan)<br/>
+[sqrt](https://github.com/ChosenChris/LispInterpreter/wiki/Predefined-functions#24-sqrt)<br/>
+[isNumber](https://github.com/ChosenChris/LispInterpreter/wiki/Predefined-functions#25-isnumber)<br/>
+[length](https://github.com/ChosenChris/LispInterpreter/wiki/Predefined-functions#26-length)<br/>
 
 <br/>
 <br/>
