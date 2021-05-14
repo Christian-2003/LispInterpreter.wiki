@@ -10,6 +10,7 @@ Predefined functions are functions, which are incoded into to source code of the
 [sqrt](https://github.com/ChosenChris/LispInterpreter/wiki/Predefined-functions#24-sqrt)<br/>
 [isNumber](https://github.com/ChosenChris/LispInterpreter/wiki/Predefined-functions#25-isnumber)<br/>
 [length](https://github.com/ChosenChris/LispInterpreter/wiki/Predefined-functions#26-length)<br/>
+[charAt](https://github.com/ChosenChris/LispInterpreter/wiki/Predefined-functions#27-charat)<br/>
 
 <br/>
 <br/>
@@ -22,6 +23,8 @@ Predefined functions are functions, which are incoded into to source code of the
 ## 2.1. `sin()`:
 ### Usage:
 This function returns the sine value of the specified position x.
+
+This function is available since **v6.0**.
 
 ### Parameter:
 _x_<br/>Represents the position of the sine value.
@@ -42,6 +45,8 @@ Sine value of the specified position x.
 ### Usage:
 This function returns the cosine value of the specified position x.
 
+This function is available since **v6.0**.
+
 ### Parameter:
 _x_<br/>Represents the position of the cosine value.
 
@@ -60,6 +65,8 @@ Cosine value of the specified position x.
 ## 2.3. `tan()`:
 ### Usage:
 This function returns the tangency value of the specified position x.
+
+This function is available since **v6.0**.
 
 ### Parameter:
 _x_<br/>Represents the position of the tangency value.
@@ -80,6 +87,8 @@ Tangency value of the specified position x.
 ### Usage:
 This function returns the root of a specified number.
 
+This function is available since **v6.0**.
+
 ### Parameter:
 _radical_<br/>Represents value, whose root should be found.
 
@@ -98,6 +107,8 @@ Root of the specified value.
 ## 2.5. `isNumber()`:
 ### Usage:
 This function checks wether it's passed parameter represents a number.
+
+This function is available since **v6.0**.
 
 ### Parameter:
 _number_<br/>Whatever should be checked to be a number.
@@ -120,8 +131,10 @@ Wether the parameter represents a number.
 ### Usage:
 This function returns the length (in characters) of any passed argument.
 
+This function is available since **v6.0**.
+
 ### Parameter:
-_number_<br/>Whose length should be determined.
+_string_<br/>Whose length should be determined.
 
 ### Return value:
 Length of the passed parameter.
@@ -131,4 +144,28 @@ Length of the passed parameter.
 1 | (defun main ()
 2 |     (princln length("Hello World"))
 3 | ))
+```
+
+<br/>
+
+## 2.7. `charAt()`:
+### Usage:
+This function returns the character at the specified position of the String. If an incorrect position (e.g. a String) is passed as parameter, the pirst character of the string is returned. If the passed position is below 0, the first character of the String is returned. If the passed position is greater than the [length](https://github.com/ChosenChris/LispInterpreter/wiki/Predefined-functions#26-length) of the String, it's last character is returned.
+
+This function is available since **v7.0**.
+
+### Parameters:
+_string_<br/>String, from which the character should be retrieved.
+
+_position_<br/>Position, at which the character should be retrieved.
+
+### Return value:
+The character at the specified position of the specified String.
+
+### Example:
+```Lisp
+1 | (defun main () (
+2 |     (princln charAt("Test String" 7))
+3 | ;;                          ^
+4 | ))
 ```
