@@ -11,6 +11,11 @@ The keyword `var` is used to **declare a new variable**. After this keyword, the
 ```lisp
 1 | (var PI) ;Declare a new variable with the name "PI".
 ```
+Variables can be initialized when they are declared. For that, simply put a value (e.g. a String) in the next spot of the list.
+### An example might be:
+```lisp
+1 | (var PI 3.1415) ;Declare a new variable with the name "PI" with a value of 3.1415.
+```
 
 <br/>
 <br/>
