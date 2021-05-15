@@ -4,11 +4,8 @@ I will not go any further into the details on how an interpreter works, since th
 
 # 2. Topics of this wiki
 - [General information about the Lisp syntax](https://github.com/ChosenChris/LispInterpreter/wiki/General-information-about-the-Lisp-syntax)
-- [Arithmetic operations](https://github.com/ChosenChris/LispInterpreter/wiki/Arithmetic-operations)
+- [Arithmetic operations](https://github.com/ChosenChris/LispInterpreter/blob/main/Documentation/Atithmetic%20operations.md)
 - [Boolean operations](https://github.com/ChosenChris/LispInterpreter/wiki/Boolean-operations)
-- [List of available keywords](https://github.com/ChosenChris/LispInterpreter/wiki/List-of-available-keywords)
+- [List of available keywords](https://github.com/ChosenChris/LispInterpreter/blob/main/Documentation/Keywords.md)
 - [Functions](https://github.com/ChosenChris/LispInterpreter/wiki/Functions)
 
-***
-
-[Next Page](https://github.com/ChosenChris/LispInterpreter/wiki/General-information-about-the-Lisp-syntax)
